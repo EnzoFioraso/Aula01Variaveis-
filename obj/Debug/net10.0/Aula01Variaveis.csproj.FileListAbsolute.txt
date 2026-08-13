@@ -26,3 +26,18 @@ D:\Enzo Fioraso\DS\Aula01Variaveis\obj\Debug\net10.0\refint\Aula01Variaveis.dll
 D:\Enzo Fioraso\DS\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.pdb
 D:\Enzo Fioraso\DS\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.genruntimeconfig.cache
 D:\Enzo Fioraso\DS\Aula01Variaveis\obj\Debug\net10.0\ref\Aula01Variaveis.dll
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\bin\Debug\net10.0\Aula01Variaveis.exe
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\bin\Debug\net10.0\Aula01Variaveis.deps.json
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\bin\Debug\net10.0\Aula01Variaveis.runtimeconfig.json
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\bin\Debug\net10.0\Aula01Variaveis.dll
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\bin\Debug\net10.0\Aula01Variaveis.pdb
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.GeneratedMSBuildEditorConfig.editorconfig
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.AssemblyInfoInputs.cache
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.AssemblyInfo.cs
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.csproj.CoreCompileInputs.cache
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.sourcelink.json
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.dll
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\refint\Aula01Variaveis.dll
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.pdb
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\Aula01Variaveis.genruntimeconfig.cache
+D:\Enzo Fioraso\SEGUNDO SEMESTRE\DS\aula 03\Aula01Variaveis\obj\Debug\net10.0\ref\Aula01Variaveis.dll
